@@ -1,0 +1,12 @@
+{
+ "name":"群英逐鹿 · 水墨战棋",
+ "short_name":"群英逐鹿",
+ "lang":"zh-CN",
+ "id":"./",
+ "start_url":"./",
+ "scope":"./",
+ "display":"standalone",
+ "theme_color":"#f6efdd",
+ "background_color":"#f5e9d6",
+ "icons":[{"src":"assets/icon-192.png","type":"image/png","sizes":"192x192"},{"src":"assets/icon-512.png","type":"image/png","sizes":"512x512"}]
+}
